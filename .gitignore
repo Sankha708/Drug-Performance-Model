@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.streamlit/
+streamlit.out.log
+streamlit.err.log
+*.log
+.venv/
+venv/
+env/
